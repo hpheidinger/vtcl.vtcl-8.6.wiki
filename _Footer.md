@@ -1,1 +1,1 @@
------ Visual Tcl (vTcl) is (c)Stewart Allen (1996-1998) -----
+----------------- Visual Tcl (vTcl) is (c)Stewart Allen (1996-1998) --------------------
