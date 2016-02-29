@@ -1,4 +1,9 @@
-Visual Tcl (vTcl)
-... the rapid way 
-to get a graphical
-application ...
+## ### Visual Tcl (vTcl)
+
+***
+
+_### ... the rapid way _
+_### to get a graphical_
+_### application ..._
+
+***
