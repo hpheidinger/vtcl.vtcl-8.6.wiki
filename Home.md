@@ -29,5 +29,5 @@ for testing since we need feedback.
 
 For the daring, preliminary packages can be found here:
 
-[Access link](https://comserve.office-on-the.net/nas/filelink.lua?id=6ef3e115264604)
-
+[Access link](https://comserve.office-on-the.net/nas/filelink.lua?id=694ef3e115264604)
+https://comserve.office-on-the.net/nas/filelink.lua?id=694ef3e115264604
