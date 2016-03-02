@@ -28,5 +28,8 @@ say it is reaching beta stage.
 We will soon provide preliminary packages in *.tar.gz, *.zip & *.rpm formats
 for testing since we need feedback.
 
+For the daring, preliminary packages can be found here:
+
+      https://comserve.office-on-the.net/nas/filelink.lua?id=6ef3e115264604
 
 
