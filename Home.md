@@ -1,5 +1,5 @@
-
-## Welcome to the vTcl-8.6 wiki! ... ![](https://github.com/hpheidinger/vtcl.vtcl-8.6/blob/master/images/title.gif)
+## Welcome to the vTcl-8.6 wiki! 
+... ![](https://github.com/hpheidinger/vtcl.vtcl-8.6/blob/master/images/title.gif)
 This GitHub repository is 'workshop' and 'melting pot' for
 the consolidation, maintenance and further development
 of Visual Tcl (vTcl).
@@ -30,6 +30,5 @@ for testing since we need feedback.
 
 For the daring, preliminary packages can be found here:
 
-      https://comserve.office-on-the.net/nas/filelink.lua?id=6ef3e115264604
-
+[Access link](https://comserve.office-on-the.net/nas/filelink.lua?id=6ef3e115264604)
 
