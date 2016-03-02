@@ -10,6 +10,7 @@
   horizontal and vertical splitters ... and a lot more ...
 * Support for freewrap. Generate binaries for Windows or Linux.
 
+***
 In the past vTcl was able to exports so-called 'Tclets' which ran in
 Netscape/MSIE like JAVA applets do.
 
