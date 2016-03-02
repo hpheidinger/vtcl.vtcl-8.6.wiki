@@ -1,4 +1,4 @@
-![](https://github.com/hpheidinger/vtcl.vtcl-8.6/blob/master/images/title-small.gif)
+![](https://github.com/hpheidinger/vtcl.vtcl-8.6/blob/master/images/title.gif)
 ## Welcome to the vTcl-8.6 wiki!
 This GitHub repository is 'workshop' and 'melting pot' for
 the consolidation, maintenance and further development
