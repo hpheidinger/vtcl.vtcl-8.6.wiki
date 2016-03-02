@@ -7,8 +7,11 @@
 * Built-in support for widget toolkits including: [incr Widgets], BLT, TkTable
 * Visual Tcl features new ready-to-use widgets: combo box, multicolumn listbox, progress bar
 * Predefined compounds available including scrolled text, scrolled listbox, scrolled canvas, 
-  horizontal and vertical splitters ... and a lot more ...
-* Support for freewrap. Generate binaries for Windows or Linux.
+  horizontal and vertical splitters 
+* Users can define own compounds during ongoing work and save them in a private 'toolboxes' for later
+  reclaim.   With a growing compound set this can lead to massively modular design and yet faster 
+  application  build times.
+* Support for 'Freewrap'. Generate binaries for Windows or Linux.
 
 ***
 In the past vTcl was able to exports so-called 'Tclets' which ran in
