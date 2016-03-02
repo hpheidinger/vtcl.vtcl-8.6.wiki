@@ -1,5 +1,5 @@
-![](https://github.com/hpheidinger/vtcl.vtcl-8.6/blob/master/images/title_small.gif)
-## Welcome to the vTcl-8.6 wiki!
+
+## Welcome to the vTcl-8.6 wiki! ![](https://github.com/hpheidinger/vtcl.vtcl-8.6/blob/master/images/title.gif)
 This GitHub repository is 'workshop' and 'melting pot' for
 the consolidation, maintenance and further development
 of Visual Tcl (vTcl).
