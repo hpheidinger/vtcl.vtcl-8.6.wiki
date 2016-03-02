@@ -1,14 +1,11 @@
-![](https://github.com/hpheidinger/vtcl.vtcl-8.6/blob/master/images/title.gif)
-
-***
-
-## Welcome to the vTcl-8.6 wiki!
-
+![](https://github.com/hpheidinger/vtcl.vtcl-8.6/blob/master/images/title.gif) ## Welcome to the vTcl-8.6 wiki!
 This GitHub repository is 'workshop' and 'melting pot' for
 the consolidation, maintenance and further development
 of Visual Tcl (vTcl).
 
 It is meant for maintainers & developers of Visual Tcl.
+
+***
 
 This is work in progress.
 Many bugs are fixed since we started on the 1.6.1a1 alpha distribution
