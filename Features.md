@@ -8,17 +8,18 @@
 * Visual Tcl features new ready-to-use widgets: combo box, multicolumn listbox, progress bar
 * Predefined compounds available including scrolled text, scrolled listbox, scrolled canvas, 
   horizontal and vertical splitters 
-* Users can define own compounds during ongoing work and save them in a private 'toolboxes' for later
-  reclaim.   With a growing compound set this can lead to massively modular design and yet faster 
-  application  build times.
+* Users can define own compounds during ongoing work and save them in private 'toolboxes' for later
+  reclaim.  With a growing compound set this can lead to massively modular design and yet faster 
+  application build times.
 * Support for 'Freewrap'. Generate binaries for Windows or Linux.
 
 ***
 In the past vTcl was able to exports so-called 'Tclets' which ran in
-Netscape/MSIE like JAVA applets do.
+Netscape/MSIE like JAVA applets do. vTcl can still do that ...
 
-By now there is no such browser plug-in available anymore; e.g. for FireFox.
-If you are familiar with writing such a plug-in, we would appreciate
-if you could join the project for the purpose.
+... but by now there is no such browser plug-in available anymore; 
+e.g. for FireFox. If you are familiar with writing such a plug-in, 
+we would appreciate if you could join the project for the purpose
+to provide such a plug-in for firefox ... 
 ***
 
