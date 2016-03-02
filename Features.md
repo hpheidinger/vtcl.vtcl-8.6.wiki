@@ -6,6 +6,15 @@
 * Imports pre-existing Tcl/Tk code.
 * Built-in support for widget toolkits including: [incr Widgets], BLT, TkTable
 * Visual Tcl features new ready-to-use widgets: combo box, multicolumn listbox, progress bar
-* Predefined compounds available including scrolled text, scrolled listbox, scrolled canvas, horizontal and vertical splitters
-* Exports Tclets which run in Netscape/MSIE. You must have the Tcl Pluginto see the Tclets.
+* Predefined compounds available including scrolled text, scrolled listbox, scrolled canvas, 
+  horizontal and vertical splitters ... and a lot more ...
 * Support for freewrap. Generate binaries for Windows or Linux.
+
+In the past vTcl was able to exports so-called 'Tclets' which ran in
+Netscape/MSIE like JAVA applets do.
+
+By now there is no such browser plug-in available anymore; e.g. for FireFox.
+If you are familiar with writing such a plug-in, we would appreciate
+if you could join the project for the purpose.
+***
+
