@@ -18,6 +18,7 @@ Then ActiveTcl provides you with 'tclsh' and 'wish', the 'teacup'
 package manager for the ActiveTcl environment and some other tools.
 
 ***
+
 *     [root@hphws ~]# ls -l /opt/ActiveTcl-8.6/bin/
 *     total 10092
 *     -rwxrwxr-x 1 root root 2584387 Nov 29  2014 base-tcl8.6-thread-linux-x86_64
@@ -29,4 +30,5 @@ package manager for the ActiveTcl environment and some other tools.
 *     -rwxr-xr-x 1 root root  197751 Feb  3 01:05 tkcon
 *     -rwxr-xr-x 1 root root    9896 Feb  3 01:05 wish
 *     -rwxr-xr-x 1 root root    9896 Feb  3 01:05 wish8.6
+
 ***
