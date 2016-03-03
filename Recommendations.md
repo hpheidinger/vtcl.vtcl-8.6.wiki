@@ -1,23 +1,30 @@
-We recommend the use of ActiveTcl-8.6 by ActiveState Corp.
-But vTcl of course also works with the TCL/TK from your
-system or a 'homebrew'  TCL/TK installation compiled from
-sources.
+We recommend the use of **ActiveTcl-8.6** by **ActiveState Software Inc**
 
-ActiveTcl is easy to install and can be maintained with 
-its internal 'teacup' package manager as you do with 'yum' (RHEL, 
-Fedora, CentOS) or 'apt' (Debian, Ubuntu).
+The Community-Edition is free for personal use and developmnt as long as
+you do not redistribute ActiveTcl in part or in whole or for development
+of commercial products. For details of the license term see their web site
+at: http://www.activestate.com
 
-After installation of Active-Tcl-8.6 from the installation package
-it lives in /opt/ActiveTcl-8.6
+But vTcl -of course- also works with the TCL/TK from your system distribution
+or a 'homebrew' TCL/TK installation compiled from sources that can be found
+at SouceForge.
+
+ActiveTcl is easy to install and can be maintained with its internal 
+'teacup' package manager as you do with 'yum' (RHEL, Fedora, CentOS)
+or 'apt' (Debian, Ubuntu).
+
+After installation of ActiveTcl-8.6 from the installation package it lives
+in /opt/ActiveTcl-8.6
 
 Include '/opt/ActiveTcl-8.6/bin/' in your systems search path
-so that 'tclsh' and 'wish' is first found in the ActiveTcl
+so that 'tclsh' and 'wish' will be first found in the ActiveTcl
 installation; i.e. 'export PATH=/opt/ActiveTcl-8.6/bin/:$PATH'
+some where in the system the user profile. (/etc/profile or ~/.profile)
 
 Then ActiveTcl provides you with 'tclsh' and 'wish', the 'teacup'
 package manager for the ActiveTcl environment and some other tools.
 
-After installation run: teacup update
+After installation run: 'teacup update'
 ... and be patient - that takes over an hour ...
 
 ***
