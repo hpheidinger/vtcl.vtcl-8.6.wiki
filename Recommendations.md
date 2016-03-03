@@ -17,6 +17,9 @@ installation; i.e. 'export PATH=/opt/ActiveTcl-8.6/bin/:$PATH'
 Then ActiveTcl provides you with 'tclsh' and 'wish', the 'teacup'
 package manager for the ActiveTcl environment and some other tools.
 
+After installation run: teacup update
+... and be patient - that takes over an hour ...
+
 ***
 
 *     [root@hphws ~]# ls -l /opt/ActiveTcl-8.6/bin/
