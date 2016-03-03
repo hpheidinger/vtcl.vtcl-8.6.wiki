@@ -2,8 +2,8 @@ We recommend the use of **ActiveTcl-8.6** by **ActiveState Software Inc**
 
 The Community-Edition is free for personal use and developmnt as long as
 you do not redistribute ActiveTcl in part or in whole or for development
-of commercial products. For details of the license term see their web site
-at: http://www.activestate.com
+of commercial products. 
+For details of the license terms see their web site at: http://www.activestate.com
 
 But vTcl -of course- also works with the TCL/TK from your system distribution
 or a 'homebrew' TCL/TK installation compiled from sources that can be found
