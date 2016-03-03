@@ -1,0 +1,36 @@
+** Recommendations
+
+We recommend the use of ActiveTcl-8.6 by ActiveState Corp.
+But vTcl of course also works with the TCL/TK from your
+system or a 'homebrew'  TCL/TK installation compiled from
+sources.
+
+ActiveTcl is easy to install and can be maintained with 
+its internal 'teacup' package manager as you do with 'yum' (RHEL, 
+Fedora, CentOS) or 'apt' (Debian, Ubuntu).
+
+After installation of Active-Tcl-8.6 from the installation package
+it lives in /opt/ActiveTcl-8.6
+
+Include '/opt/ActiveTcl-8.6/bin/' in your systems search path
+so that 'tclsh' and 'wish' is first found in the ActiveTcl
+installation; i.e. 'export PATH=/opt/ActiveTcl-8.6/bin/:$PATH'
+
+Then ActiveTcl provides you with 'tclsh' and 'wish', the 'teacup'
+package manager for the ActiveTcl environment and some other tools.
+
+***
+
+[root@hphws ~]# ls -l /opt/ActiveTcl-8.6/bin/
+total 10092
+-rwxrwxr-x 1 root root 2584387 Nov 29  2014 base-tcl8.6-thread-linux-x86_64
+-rwxrwxr-x 1 root root 3544571 Nov 29  2014 base-tk8.6-thread-linux-x86_64
+-rwxr-xr-x 1 root root    8649 Feb  3 01:05 tclsh
+-rwxr-xr-x 1 root root    8649 Feb  3 01:05 tclsh8.6
+-rwxr-xr-x 1 root root  377573 Feb  3 01:05 tclvfse
+-rwxr-xr-x 1 root root 3544959 Nov 29  2014 teacup
+-rwxr-xr-x 1 root root  197751 Feb  3 01:05 tkcon
+-rwxr-xr-x 1 root root    9896 Feb  3 01:05 wish
+-rwxr-xr-x 1 root root    9896 Feb  3 01:05 wish8.6
+
+***
