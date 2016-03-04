@@ -19,7 +19,7 @@ in /opt/ActiveTcl-8.6
 Include '/opt/ActiveTcl-8.6/bin/' in your systems search path
 so that 'tclsh' and 'wish' will be first found in the ActiveTcl
 installation; i.e. 'export PATH=/opt/ActiveTcl-8.6/bin/:$PATH'
-some where in the system the user profile. (/etc/profile or ~/.profile)
+somewhere in the system the user profile. (/etc/profile or ~/.profile)
 
 Then ActiveTcl provides you with 'tclsh' and 'wish', the 'teacup'
 package manager for the ActiveTcl environment and some other tools.
