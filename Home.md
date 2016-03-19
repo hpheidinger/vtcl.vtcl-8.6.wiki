@@ -29,6 +29,6 @@ for testing since we need feedback.
 
 For the daring, packages pulled from the GitHub repository can be found here:
 
-[Access link](https://comserve.office-on-the.net/nas)
-Login:    vtcl
+[Access link](https://comserve.office-on-the.net/nas),
+Login:    vtcl,
 Password: anonymous
